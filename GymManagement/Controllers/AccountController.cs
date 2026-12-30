@@ -39,7 +39,7 @@ namespace GymManagement.PL.Controllers
                 return View(model);
             }
 
-            var signInResult = await _signInManager.PasswordSignInAsync(user, model.Password, model.RememberMe, false);
+            var signInResult = await _signInManager.PasswordSignInAsync(user, model.Password, model.RememberMe, true);
 
             if (signInResult.Succeeded)
             {

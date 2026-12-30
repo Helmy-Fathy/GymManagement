@@ -46,7 +46,7 @@ namespace GymManagement.PL.Controllers
         public async Task<IActionResult> Create(CreateBookingViewModel model, CancellationToken ct)
         {
             var result = await _bookingService.CreateNewBookingAsync(model, ct);
-            TempData[result.success ? "Success" : "Error Message"] = result.success ? "Booking Created Successfully.." : result.error;
+            TempData[result.success ? "SuccessMessage" : "ErrorMessage"] = result.success ? "Booking Created Successfully.." : result.error;
             return RedirectToAction(nameof(GetMembersForUpComingSession), new { id = model.SessionId });
         }
 
@@ -54,7 +54,7 @@ namespace GymManagement.PL.Controllers
         public async Task<IActionResult> Cancel(int memberId, int sessionId,CancellationToken ct)
         {
             var result = await _bookingService.CancelBookingAsync(memberId, sessionId, ct);
-            TempData[result.success ? "Success" : "Error Message"] = result.success ? "Booking Cancelled Successfully.." : result.error;
+            TempData[result.success ? "SuccessMessage" : "ErrorMessage"] = result.success ? "Booking Cancelled Successfully.." : result.error;
             return RedirectToAction(nameof(GetMembersForUpComingSession), new { id = sessionId});
         }
 
@@ -62,7 +62,7 @@ namespace GymManagement.PL.Controllers
         public async Task<IActionResult> Attended(int memberId, int sessionId, CancellationToken ct)
         {   
             var result = await _bookingService.MarkAsAttendedAsync(memberId, sessionId, ct);
-            TempData[result.success ? "Success" : "Error Message"] = result.success ? "Attended Recorded Successfully.." : result.error;
+            TempData[result.success ? "SuccessMessage" : "ErrorMessage"] = result.success ? "Attended Recorded Successfully.." : result.error;
             return RedirectToAction(nameof(GetMembersForOngoingSession), new { id = sessionId });
         }
 

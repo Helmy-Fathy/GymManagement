@@ -46,7 +46,7 @@ namespace GymManagement.DAL.Data.DataSeeding
                     {
                         FirstName = "Helmy",
                         LastName = "Fathy",
-                        Email = "7elmyfathy@gmail.com",
+                        Email = "helmyfathy@gmail.com",
                         UserName = "HelmyFathy",
                         PhoneNumber = "01140137819"
                     };
@@ -57,7 +57,7 @@ namespace GymManagement.DAL.Data.DataSeeding
                     {
                         FirstName = "Mohamed",
                         LastName = "Fathy",
-                        Email = "mohamedfathy@gmail.com",
+                        Email = "m0hamedfathy@gmail.com",
                         UserName = "MohamedFathy",
                         PhoneNumber = "01066448576"
                     };
